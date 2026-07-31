@@ -1,0 +1,9 @@
+# Runtime data
+/data/
+
+# Local environment files
+.env*
+
+# Build outputs
+/bin/
+*.out
